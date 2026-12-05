@@ -1,6 +1,6 @@
 # SEO / link health
 
-_Last checked: 2026-12-04 04:44 UTC, by `scripts/seo_health_check.py`. Regenerated daily; hand edits here will just be overwritten._
+_Last checked: 2026-12-05 12:31 UTC, by `scripts/seo_health_check.py`. Regenerated daily; hand edits here will just be overwritten._
 
 ## Live pages
 
@@ -19,5 +19,6 @@ _Last checked: 2026-12-04 04:44 UTC, by `scripts/seo_health_check.py`. Regenerat
 
 ## Repos missing a description or topics
 
+- `authpilot`: missing description, topics
 - `openresume-live`: missing topics
 - `volfit`: missing description, topics
