@@ -206,7 +206,7 @@ Open pull requests are waiting on review and are not shipped work. Counts and st
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
-  <img src="assets/stats.svg" width="100%" alt="Krishna Anubhav on GitHub: 8 original public repos; 48 pull requests opened on other projects, 24 merged, 17 open and 7 closed without merging; on GitHub since 2022; language mix across own repos by bytes: Python 37%, Rust 28%, JavaScript 11%, C++ 9%" />
+  <img src="assets/stats.svg" width="100%" alt="Krishna Anubhav on GitHub: 9 original public repos; 48 pull requests opened on other projects, 24 merged, 17 open and 7 closed without merging; on GitHub since 2022; language mix across own repos by bytes: Python 28%, TypeScript 27%, Rust 21%, JavaScript 8%" />
 </picture>
 <!-- AUTO:statsalt:end -->
 
