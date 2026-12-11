@@ -3,10 +3,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/hero.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/hero-light.svg" /><img src="assets/hud/hero.svg" width="100%" alt="Krishna Anubhav. Investment banking associate who builds products. Wall Street brain, normal-human language." /></picture>
 
 <p align="center">
-<a href="https://krishnaanubhav.com"><img src="https://img.shields.io/badge/site-krishnaanubhav.com-00e5ff?style=for-the-badge&labelColor=05060d" alt="Website" /></a>
-<a href="https://krishnaanubhav.com/newsletter/"><img src="https://img.shields.io/badge/newsletter-subscribe-ff2bd6?style=for-the-badge&labelColor=05060d" alt="Newsletter" /></a>
-<a href="https://x.com/heykav"><img src="https://img.shields.io/badge/X-@heykav-e8f1ff?style=for-the-badge&logo=x&labelColor=05060d" alt="X" /></a>
-<a href="https://www.linkedin.com/in/krishnaanubhav"><img src="https://img.shields.io/badge/LinkedIn-krishnaanubhav-7cff6b?style=for-the-badge&logo=linkedin&labelColor=05060d" alt="LinkedIn" /></a>
+<a href="https://krishnaanubhav.com"><img src="https://img.shields.io/badge/site-krishnaanubhav.com-00FF66?style=for-the-badge&labelColor=090A09" alt="Website" /></a>
+<a href="https://krishnaanubhav.com/newsletter/"><img src="https://img.shields.io/badge/newsletter-subscribe-B6FF2E?style=for-the-badge&labelColor=090A09" alt="Newsletter" /></a>
+<a href="https://x.com/heykav"><img src="https://img.shields.io/badge/X-@heykav-F4F5F2?style=for-the-badge&logo=x&labelColor=090A09" alt="X" /></a>
+<a href="https://www.linkedin.com/in/krishnaanubhav"><img src="https://img.shields.io/badge/LinkedIn-krishnaanubhav-00FF66?style=for-the-badge&logo=linkedin&labelColor=090A09" alt="LinkedIn" /></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/terminal.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/terminal-light.svg" /><img src="assets/hud/terminal.svg" width="100%" alt="Terminal intro: whoami, Krishna Anubhav, investment banking associate who builds products. Focus: valuation, derivatives, market microstructure and tools people actually use. Rule: do not trust a number until you have rebuilt the model behind it." /></picture>
