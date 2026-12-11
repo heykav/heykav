@@ -112,7 +112,7 @@ def floor(p):
 .dr{{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 6s ease-out infinite}}
 @keyframes dr{{0%{{stroke-dashoffset:1}}70%,100%{{stroke-dashoffset:0}}}}
 .dot{{animation:dot 6s ease-out infinite;offset-rotate:0deg}}
-.tk{{animation:tk 30s linear infinite}}@keyframes tk{{to{{transform:translateX(-1050px)}}}}
+.tk{{animation:tk 30s linear infinite}}@keyframes tk{{to{{transform:translateX(-LOOPpx)}}}}
 .pl{{animation:pl 1.6s ease-in-out infinite}}@keyframes pl{{50%{{opacity:.2}}}}
 .sw{{animation:sw 3s linear infinite}}@keyframes sw{{from{{transform:translateX(0)}}to{{transform:translateX(370px)}}}}
 @media (prefers-reduced-motion:reduce){{*{{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}}}
@@ -125,21 +125,23 @@ def floor(p):
                  f'<text class="t" x="{x + 14}" y="72" font-size="11" fill="{p["muted"]}">{lab}</text>'
                  f'<circle class="pl" cx="{x + 352}" cy="68" r="4" fill="{p["a"]}"/>')
     # candles: a random walk, appearing one by one
-    px, x = 200.0, 40
-    n = 26
+    n, px, bars = 26, 200.0, []
     for i in range(n):
         o = px
-        c = o + rnd.gauss(0.6, 9)
-        hi, lo = max(o, c) + rnd.random() * 8, min(o, c) - rnd.random() * 8
-        up = c >= o
-        col = p["a"] if up else p["dim"]
+        c = o + rnd.gauss(0.8, 6)
+        bars.append((o, c, max(o, c) + rnd.random() * 4, min(o, c) - rnd.random() * 4))
+        px = c
+    lo_all, hi_all = min(b[3] for b in bars), max(b[2] for b in bars)
+    Y = lambda v: 300 - (v - lo_all) / (hi_all - lo_all) * 200
+    x = 40
+    for i, (o, c, hi, lo) in enumerate(bars):
+        col = p["a"] if c >= o else p["dim"]
         k = len(css)
         a = i / n * 70
         css.append(f".k{k}{{animation-name:k{k}}}@keyframes k{k}{{0%,{a:.1f}%{{opacity:0}}{a + .1:.1f}%,96%{{opacity:1}}100%{{opacity:0}}}}")
-        Y = lambda v: 300 - (v - 140) * 1.3
         g.append(f'<g class="c k{k}"><line x1="{x + 5}" x2="{x + 5}" y1="{Y(hi):.1f}" y2="{Y(lo):.1f}" stroke="{col}"/>'
-                 f'<rect x="{x}" y="{Y(max(o, c)):.1f}" width="10" height="{max(2, abs(c - o) * 1.3):.1f}" fill="{col}"/></g>')
-        px, x = c, x + 13
+                 f'<rect x="{x}" y="{Y(max(o, c)):.1f}" width="10" height="{max(2, Y(min(o, c)) - Y(max(o, c))):.1f}" fill="{col}"/></g>')
+        x += 13
     # order book: bids/asks breathing
     cx = 600
     for i in range(9):
@@ -169,16 +171,17 @@ def floor(p):
     items = ["VANNA ▲ greeks", "RIVET ▲ lbo/dcf", "MICROPRICE ▲ rust", "QUANTDECK ▲ backtest", "FPGA-SIM ▲ cycles",
              "VOLFIT ▲ svi", "AUTHPILOT ▲ oauth", "PHOTOFACE ▲ local", "OPENRESUME ▲ no-ai", "TEND ▲ macos"]
     tape, x = [], 20
+    loop = sum(int(len(it) * 8.6) + 44 for it in items)
     for _ in range(2):
         for it in items:
             name, _, rest = it.partition(" ▲ ")
             tape.append(f'<text class="t" x="{x}" y="{h - 34}" font-size="14"><tspan fill="{p["title"]}">{name}</tspan>'
                         f'<tspan fill="{p["a"]}"> ▲ </tspan><tspan fill="{p["muted"]}">{rest}</tspan></text>')
-            x += 105
+            x += int(len(it) * 8.6) + 44
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img" aria-labelledby="t d">
 <title id="t">Trading floor</title><desc id="d">An animated dashboard: candles drawing in, an order book breathing around a micro-price line, an equity curve tracing out, and a ticker tape of my projects. Illustrative random walk, not market data.</desc>
 <defs><clipPath id="c"><rect width="{W}" height="{h}" rx="14"/></clipPath><clipPath id="tc"><rect x="0" y="{h - 62}" width="{W}" height="44"/></clipPath></defs>
-<style>{''.join(css)}</style>
+<style>{''.join(css).replace("LOOP", str(loop))}</style>
 <g clip-path="url(#c)">{chrome(p, h, "floor.live — illustrative, not market data")}
 {''.join(g)}
 <rect y="{h - 62}" width="{W}" height="1" fill="{p["bar_line"]}"/>
