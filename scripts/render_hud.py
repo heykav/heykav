@@ -13,12 +13,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace"
-SANS = "Georgia,'Times New Roman',serif"
+SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 
-DARK = dict(bg="#090A09", bg2="#0d0f0d", ink="#F4F5F2", dim="#9a9c96", grid="#1a1b1a",
-            c1="#00FF66", c2="#B6FF2E", c3="#00FF66", warn="#B6FF2E", glow=1)
-LIGHT = dict(bg="#F4F5F2", bg2="#eceeea", ink="#111211", dim="#54564f", grid="#e2e3df",
-             c1="#00A84A", c2="#5f9a00", c3="#00A84A", warn="#5f9a00", glow=0)
+DARK = dict(bg="#05060d", bg2="#0b0f1f", ink="#e8f1ff", dim="#7d8bb0", grid="#16204a",
+            c1="#00e5ff", c2="#ff2bd6", c3="#7cff6b", warn="#ffb547", glow=1)
+LIGHT = dict(bg="#f5f7fc", bg2="#e9eef8", ink="#0a1230", dim="#4f5b7d", grid="#d3dbef",
+             c1="#0077c8", c2="#c4127f", c3="#1f8f2d", warn="#b86e00", glow=0)
 
 # name, repo (None = private), demo, accent, tags, tagline (true, plain, no numbers we cannot back)
 PROJECTS = [
@@ -73,7 +73,7 @@ def defs(p, w, h, extra=""):
            '<filter id="glow"><feOffset dx="0" dy="0"/></filter>'
     return f"""<defs>
 <linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{p['bg']}"/><stop offset="1" stop-color="{p['bg2']}"/></linearGradient>
-<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{p['c1']}"/><stop offset=".7" stop-color="{p['c2']}"/><stop offset="1" stop-color="{p['c2']}" stop-opacity=".2"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{p['c1']}"/><stop offset=".5" stop-color="{p['c2']}"/><stop offset="1" stop-color="{p['c3']}"/></linearGradient>
 <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="{p['grid']}" stroke-width="1"/></pattern>
 <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="{p['ink']}" opacity=".035"/></pattern>
 <clipPath id="clip"><rect width="{w}" height="{h}" rx="16"/></clipPath>
@@ -146,8 +146,8 @@ def hero(p):
 {rings}
 <text x="60" y="78" class="f" font-size="14" fill="{p['c1']}" letter-spacing="4">// SYS.ONLINE <tspan fill="{p['c3']}" class="blink">●</tspan>  USER: heykav</text>
 <g class="glitch">
-<text x="57" y="166" class="s" font-size="68" font-weight="800" fill="{p['c2']}" opacity=".25" letter-spacing="2">{name}</text>
-<text x="63" y="162" class="s" font-size="68" font-weight="800" fill="{p['c1']}" opacity=".25" letter-spacing="2">{name}</text>
+<text x="57" y="166" class="s" font-size="68" font-weight="800" fill="{p['c2']}" opacity=".55" letter-spacing="2">{name}</text>
+<text x="63" y="162" class="s" font-size="68" font-weight="800" fill="{p['c1']}" opacity=".55" letter-spacing="2">{name}</text>
 <text x="60" y="164" class="s" font-size="68" font-weight="800" fill="{p['ink']}" letter-spacing="2">{name}</text>
 </g>
 <text x="60" y="212" class="s" font-size="24" fill="{p['ink']}" opacity=".9">Investment banking associate who builds products.</text>
@@ -200,8 +200,8 @@ def card(p, proj, idx):
     name, repo, demo, acc, tags, tag = proj
     w, h = 600, 220
     a = p[acc]
-    body = "".join(f'<text x="28" y="{108 + i * 22}" class="f" font-size="13" fill="{p["ink"]}" opacity=".8">{escape(l)}</text>'
-                   for i, l in enumerate(wrap(tag, 62)[:3]))
+    body = "".join(f'<text x="28" y="{108 + i * 22}" class="s" font-size="15" fill="{p["ink"]}" opacity=".88">{escape(l)}</text>'
+                   for i, l in enumerate(wrap(tag, 64)[:3]))
     x = 28
     chips = ""
     for t in tags:
@@ -257,22 +257,6 @@ def divider(p, label):
 
 # ---------- per-repo assets ----------
 
-def repo_strip(p, title, kicker, w=1280, h=96):
-    """Compact HUD bar for repos that already have their own hero image."""
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t">
-<title id="t">{escape(title)}, part of github.com/heykav</title>
-{defs(p, w, h)}<style>{BASE_CSS}</style>
-<g clip-path="url(#clip)">
-<rect width="{w}" height="{h}" fill="url(#bgG)"/><rect width="{w}" height="{h}" fill="url(#grid)" opacity=".5"/><rect width="{w}" height="{h}" fill="url(#scan)"/>
-<rect class="sweep" width="160" height="{h}" fill="{p['c1']}" opacity=".07"/>
-<rect y="{h - 3}" width="{w}" height="3" fill="url(#neon)"/>
-<text x="40" y="38" class="f" font-size="13" fill="{p['c1']}" letter-spacing="4">// {escape(kicker.upper())}<tspan fill="{p['c3']}" class="blink"> ●</tspan></text>
-<text x="40" y="72" class="s" font-size="28" font-weight="800" fill="{p['ink']}">{escape(title)}</text>
-<text x="{w - 40}" y="58" text-anchor="end" class="f" font-size="13" fill="{p['dim']}" letter-spacing="2">HEYKAV / LAUNCH BAY  <tspan fill="{p['c2']}">◆</tspan></text>
-<g transform="translate({w - 340} 48)"><g class="spin"><circle r="26" fill="none" stroke="{p['c2']}" stroke-width="2" stroke-dasharray="30 10"/></g><circle r="4" fill="{p['c1']}" filter="url(#glow)"/></g>
-</g></svg>"""
-
-
 def repo_banner(p, title, tagline, kicker, w=1280, h=320, animated=True):
     big = 64 if len(title) <= 16 else 52
     sub = "".join(f'<text x="64" y="{200 + i * 30}" class="s" font-size="22" fill="{p["ink"]}" opacity=".9">{escape(l)}</text>'
@@ -290,7 +274,7 @@ def repo_banner(p, title, tagline, kicker, w=1280, h=320, animated=True):
 {floor(p, w, h, h - 64) if animated else f'<rect y="{h - 4}" width="{w}" height="4" fill="url(#neon)"/>'}
 <rect width="{w}" height="{h}" fill="url(#scan)"/>{anim_bits}{rings}
 <text x="64" y="72" class="f" font-size="15" fill="{p['c1']}" letter-spacing="4">// {escape(kicker.upper())}<tspan fill="{p['c3']}" class="blink"> ●</tspan></text>
-<g class="glitch"><text x="61" y="{150}" class="s" font-size="{big}" font-weight="800" fill="{p['c1']}" opacity=".22">{escape(title)}</text>
+<g class="glitch"><text x="61" y="{150}" class="s" font-size="{big}" font-weight="800" fill="{p['c2']}" opacity=".5">{escape(title)}</text>
 <text x="64" y="{148}" class="s" font-size="{big}" font-weight="800" fill="{p['ink']}">{escape(title)}</text></g>
 {sub}
 <text x="64" y="{h - 22}" class="f" font-size="13" fill="{p['dim']}" letter-spacing="2">github.com/heykav · krishnaanubhav.com</text>
@@ -314,7 +298,7 @@ def social(title, tagline, kicker):
 <g transform="translate(1060 230)"><circle r="130" fill="none" stroke="{p['c1']}" stroke-width="3" stroke-dasharray="50 18 6 18"/>
 <circle r="92" fill="none" stroke="{p['c2']}" stroke-width="3" stroke-dasharray="110 36"/><circle r="56" fill="none" stroke="{p['c3']}" stroke-width="2" stroke-dasharray="8 8"/><circle r="9" fill="{p['c2']}"/></g>
 <text x="80" y="140" font-family="{MONO}" font-size="24" fill="{p['c1']}" letter-spacing="6">// {escape(kicker.upper())}</text>
-<text x="76" y="{260}" font-family="{SANS}" font-size="{big}" font-weight="800" fill="{p['c1']}" opacity=".22">{escape(title)}</text>
+<text x="76" y="{260}" font-family="{SANS}" font-size="{big}" font-weight="800" fill="{p['c2']}" opacity=".5">{escape(title)}</text>
 <text x="80" y="{256}" font-family="{SANS}" font-size="{big}" font-weight="800" fill="{p['ink']}">{escape(title)}</text>
 {lines}
 <text x="80" y="600" font-family="{MONO}" font-size="22" fill="{p['dim']}" letter-spacing="3">github.com/heykav</text>
@@ -348,8 +332,6 @@ def main():
         write(out / "banner.svg", repo_banner(DARK, title, tagline, kicker))
         write(out / "banner-light.svg", repo_banner(LIGHT, title, tagline, kicker))
         write(out / "social-preview.svg", social(title, tagline, kicker))
-        write(out / "strip.svg", repo_strip(DARK, title, kicker))
-        write(out / "strip-light.svg", repo_strip(LIGHT, title, kicker))
 
 
 # repo key -> (title, tagline, kicker). Taglines restate each README, nothing more.
