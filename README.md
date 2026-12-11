@@ -6,6 +6,13 @@
   <img src="assets/banner.svg" width="100%" alt="Krishna Anubhav. Finance, engineering and quantitative systems. Engineer, then SaaS founder and operator, then MBA, now investment banking. I spent years building businesses; now I am learning how investors value them." />
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/boot.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/boot-light.svg" />
+  <img src="assets/boot.svg" width="100%" alt="An animated terminal boot sequence that loads each of my projects, with falling digits and Greek letters beside it. Decorative." />
+</picture>
+
+
 <p align="center">
 <a href="#about">About</a> ·
 <a href="#live-products">Live products</a> ·
@@ -46,6 +53,14 @@ Things people can use today, without cloning anything.
 </p>
 
 **Try it live:** [Tend](https://tend.krishnaanubhav.com) · [AuthPilot](https://authpilot.krishnaanubhav.com) · [volfit](https://heykav.github.io/volfit/) · [Rivet](https://heykav.github.io/pe-financial-calculator/) · [vanna](https://heykav.github.io/vanna/) · [QuantDeck](https://heykav.github.io/quantdeck/) · [MicroPrice-Rust](https://heykav.github.io/microprice-rust/) · [OpenResume Live](https://heykav.github.io/openresume-live/)
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/floor.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/floor-light.svg" />
+  <img src="assets/floor.svg" width="100%" alt="An animated dashboard: candles drawing in, an order book breathing around a micro-price line, an equity curve tracing out, and a ticker tape of my projects. Illustrative random walk, not market data." />
+</picture>
 
 <br/>
 
