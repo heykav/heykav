@@ -48,5 +48,29 @@
       "OpenCV"
     ],
     "summary": "A local desktop app that finds, clusters and lets you correct faces in a photo library. A face you fix by hand is pinned and never moved again."
+  },
+  "volfit": {
+    "description": "A no-install browser tool that reads the public Deribit BTC or ETH option book, inverts a Black-76 implied vol from every usable quote, fits a raw SVI smile per expiry, tests each fit for butterfly and calendar arbitrage, and draws the 3D surface. No server and no API key.",
+    "tags": [
+      "JavaScript",
+      "Options"
+    ],
+    "summary": "Live Deribit options to implied vols, a raw SVI smile per expiry and butterfly and calendar arbitrage checks, drawn as a 3D surface. Runs in the browser."
+  },
+  "authpilot": {
+    "description": "Answers one question for a developer building an AI agent: what will it take to let users connect this app? Reviewed guides for known apps and live checks of first-party docs for anything else, with labelled sources.",
+    "tags": [
+      "TypeScript",
+      "Next.js"
+    ],
+    "summary": "What will it take to let users connect an app to your AI agent? Reviewed OAuth guides plus live checks of first-party docs, each with labelled sources."
+  },
+  "openresume-live": {
+    "description": "A browser-based resume and portfolio editor with a live preview. Drafts stay in the browser; PDF and DOCX imports are parsed locally. No AI inference.",
+    "tags": [
+      "TypeScript",
+      "React"
+    ],
+    "summary": "A resume and portfolio editor with a live preview. No account and no AI; drafts stay in your browser and imports are parsed locally."
   }
 }

@@ -131,13 +131,83 @@ def g_faces(p):
     return "".join(out)
 
 
+def g_smile(p):
+    """volfit: an implied-vol smile per expiry, with fitted quotes."""
+    out = []
+    for j, (lift, col) in enumerate(((0, p["a"]), (22, p["b"]), (40, p["muted"]))):
+        pts = [(x, 120 - lift - 0.0042 * (x - 120) ** 2) for x in range(10, 214, 12)]
+        d = " ".join(f"{'M' if i == 0 else 'L'}{VX + x:.0f},{VY + y:.1f}" for i, (x, y) in enumerate(pts))
+        out.append(f'<path class="draw" style="animation-delay:{0.2 * j:.1f}s" pathLength="1" d="{d}" fill="none" '
+                   f'stroke="{col}" stroke-width="2" stroke-linecap="round"/>')
+        if j == 0:
+            for k, (x, y) in enumerate(pts[::2]):
+                out.append(f'<circle class="pop" style="animation-delay:{0.05 * k:.2f}s" cx="{VX + x:.0f}" '
+                           f'cy="{VY + y + (3 if k % 2 else -3):.1f}" r="3" fill="{p["a"]}" fill-opacity="0.6"/>')
+    out.append(f'<line x1="{VX}" y1="{VY + 130}" x2="{VX + VW}" y2="{VY + 130}" stroke="{p["dim"]}"/>')
+    return "".join(out)
+
+
+def g_checklist(p):
+    """authpilot: setup steps, each marked agent-preparable or a person's job."""
+    rows = [("register app", p["a"]), ("set redirect URI", p["a"]), ("request scopes", p["b"]),
+            ("app review", p["dim"]), ("go live", p["dim"])]
+    out = []
+    for i, (lab, col) in enumerate(rows):
+        y = VY + 14 + i * 24
+        out.append(f'<rect class="pop" style="animation-delay:{0.15 * i:.2f}s" x="{VX + 4}" y="{y}" width="14" height="14" rx="3" '
+                   f'fill="{col}" fill-opacity="{0.9 if col != p["dim"] else 0.5}"/>'
+                   f'<text x="{VX + 28}" y="{y + 11}" font-family=\'{MONO}\' font-size="11" fill="{p["muted"]}">{lab}</text>')
+    return "".join(out)
+
+
+def g_resume(p):
+    """openresume-live: an editor beside a live preview."""
+    out = [f'<rect x="{VX}" y="{VY + 6}" width="92" height="124" rx="4" fill="none" stroke="{p["dim"]}"/>',
+           f'<rect x="{VX + 108}" y="{VY + 6}" width="110" height="124" rx="4" fill="none" stroke="{p["dim"]}"/>']
+    for i in range(6):
+        out.append(f'<rect x="{VX + 10}" y="{VY + 18 + i * 18}" width="{70 - (i % 3) * 14}" height="7" rx="3" fill="{p["dim"]}"/>')
+    out.append(f'<rect x="{VX + 118}" y="{VY + 16}" width="60" height="10" rx="3" fill="{p["a"]}"/>')
+    for i in range(5):
+        out.append(f'<rect class="grow" style="animation-delay:{0.12 * i:.2f}s" x="{VX + 118}" y="{VY + 38 + i * 17}" '
+                   f'width="{88 - (i % 2) * 22}" height="7" rx="3" fill="{p["b"] if i == 0 else p["muted"]}" fill-opacity="0.8"/>')
+    out.append(f'<text class="blink" x="{VX + 96}" y="{VY + 72}" font-family=\'{MONO}\' font-size="12" fill="{p["a"]}">→</text>')
+    return "".join(out)
+
+
+def g_mac(p):
+    """Tend: measure, explain, then act only on approval."""
+    out = []
+    for i, (h, lab) in enumerate(((96, "measure"), (70, "explain"), (40, "approve"))):
+        x = VX + 10 + i * 70
+        out.append(f'<rect class="rise" style="animation-delay:{0.2 * i:.1f}s" x="{x}" y="{VY + 118 - h}" width="40" height="{h}" rx="3" '
+                   f'fill="{p["a"] if i < 2 else p["b"]}" fill-opacity="{0.9 - 0.2 * i:.1f}"/>'
+                   f'<text x="{x + 20}" y="{VY + 134}" text-anchor="middle" font-family=\'{MONO}\' font-size="10" fill="{p["muted"]}">{lab}</text>')
+    return "".join(out)
+
+
+def g_pen(p):
+    """krishnaanubhav.com: writing, a valuation line drawn in."""
+    d = f"M{VX},{VY + 110} C{VX + 60},{VY + 100} {VX + 90},{VY + 40} {VX + 140},{VY + 50} S{VX + 200},{VY + 20} {VX + 214},{VY + 18}"
+    out = [f'<path class="draw" pathLength="1" d="{d}" fill="none" stroke="{p["a"]}" stroke-width="2.5" stroke-linecap="round"/>']
+    for i in range(4):
+        out.append(f'<rect x="{VX}" y="{VY + 4 + i * 11}" width="{110 - i * 22}" height="5" rx="2" fill="{p["dim"]}"/>')
+    out.append(f'<circle class="blink" cx="{VX + 214}" cy="{VY + 18}" r="4.5" fill="{p["b"]}"/>')
+    out.append(f'<line x1="{VX}" y1="{VY + 130}" x2="{VX + VW}" y2="{VY + 130}" stroke="{p["dim"]}"/>')
+    return "".join(out)
+
+
 GRAPHICS = {
     "vanna": g_waterfall, "pe-financial-calculator": g_lbo, "microprice-rust": g_book,
     "quantdeck": g_curve, "fpga-sim-core": g_pipe, "photoface": g_faces,
+    "volfit": g_smile, "authpilot": g_checklist, "openresume-live": g_resume,
 }
+# Live products without a public repo: rendered by scripts/render_products.py, not by curated().
+PRODUCT_GRAPHICS = {"Tend": g_mac, "krishnaanubhav.com": g_pen}
 FILES = {  # display filename in the window bar
     "vanna": "vanna.py", "pe-financial-calculator": "rivet.js", "microprice-rust": "microprice.rs",
     "quantdeck": "quantdeck.py", "fpga-sim-core": "datapath.cpp", "photoface": "photoface.py",
+    "volfit": "svi_fit.js", "authpilot": "research.ts", "openresume-live": "editor.tsx",
+    "Tend": "Tend.app", "krishnaanubhav.com": "newsletter.md",
 }
 
 CSS = """
@@ -178,7 +248,7 @@ def card(project, p):
                   f'<text x="{x + w / 2:.0f}" y="{CH - 25}" text-anchor="middle" font-family=\'{MONO}\' '
                   f'font-size="11" fill="{p["chip_text"]}">{esc(t)}</text>')
         x += w + 8
-    graphic = GRAPHICS[name](p)
+    graphic = {**GRAPHICS, **PRODUCT_GRAPHICS}[name](p)
     desc = (f'{project["summary"]} Decorative graphic, no data.')
     return f'''<svg width="{CW}" height="{CH}" viewBox="0 0 {CW} {CH}" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
 <title id="t">{esc(name)}</title>

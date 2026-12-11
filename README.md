@@ -1,38 +1,22 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/hero.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/hero-light.svg?v=brand" /><img src="assets/hud/hero.svg?v=brand" width="100%" alt="Krishna Anubhav. Investment banking associate who builds products. Wall Street brain, normal-human language." /></picture>
-
-<p align="center">
-<a href="https://krishnaanubhav.com"><img src="https://img.shields.io/badge/site-krishnaanubhav.com-00FF66?style=for-the-badge&labelColor=090A09" alt="Website" /></a>
-<a href="https://krishnaanubhav.com/newsletter/"><img src="https://img.shields.io/badge/newsletter-subscribe-B6FF2E?style=for-the-badge&labelColor=090A09" alt="Newsletter" /></a>
-<a href="https://x.com/heykav"><img src="https://img.shields.io/badge/X-@heykav-F4F5F2?style=for-the-badge&logo=x&labelColor=090A09" alt="X" /></a>
-<a href="https://www.linkedin.com/in/krishnaanubhav"><img src="https://img.shields.io/badge/LinkedIn-krishnaanubhav-00FF66?style=for-the-badge&logo=linkedin&labelColor=090A09" alt="LinkedIn" /></a>
-</p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/terminal.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/terminal-light.svg?v=brand" /><img src="assets/hud/terminal.svg?v=brand" width="100%" alt="Terminal intro: whoami, Krishna Anubhav, investment banking associate who builds products. Focus: valuation, derivatives, market microstructure and tools people actually use. Rule: do not trust a number until you have rebuilt the model behind it." /></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+  <img src="assets/banner.svg" width="100%" alt="Krishna Anubhav. Finance, engineering and quantitative systems. Engineer, then SaaS founder and operator, then MBA, now investment banking. I spent years building businesses; now I am learning how investors value them." />
+</picture>
 
 <p align="center">
 <a href="#about">About</a> ·
+<a href="#live-products">Live products</a> ·
 <a href="#selected-work">Selected work</a> ·
 <a href="#patches-upstream">Patches upstream</a> ·
 <a href="#how-i-work">How I work</a> ·
-<a href="#contact">Contact</a>
+<a href="#contact">Contact</a> ·
+<a href="https://krishnaanubhav.com/newsletter/">Newsletter</a>
 </p>
 
 </div>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/div-launch-bay.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/div-launch-bay-light.svg?v=brand" /><img src="assets/hud/div-launch-bay.svg?v=brand" width="100%" alt="Launch bay" /></picture>
-
-<table>
-<tr><td width="50%" valign="top"><a href="https://tend.krishnaanubhav.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/cards/tend.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/cards/tend-light.svg?v=brand" /><img src="assets/hud/cards/tend.svg?v=brand" width="100%" alt="Tend: A free, local-first care tool for Apple silicon Macs: measures what slows it, explains it, and changes nothing until you approve." /></picture></a><br/><sub><a href="https://tend.krishnaanubhav.com">live</a></sub></td><td width="50%" valign="top"><a href="https://authpilot.krishnaanubhav.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/cards/authpilot.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/cards/authpilot-light.svg?v=brand" /><img src="assets/hud/cards/authpilot.svg?v=brand" width="100%" alt="AuthPilot: What it takes to let users connect an app to your AI agent: reviewed OAuth guides plus live checks with first-party sources." /></picture></a><br/><sub><a href="https://authpilot.krishnaanubhav.com">live</a> · <a href="https://github.com/heykav/authpilot">code</a></sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://heykav.github.io/volfit/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/cards/volfit.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/cards/volfit-light.svg?v=brand" /><img src="assets/hud/cards/volfit.svg?v=brand" width="100%" alt="volfit: Live Deribit option book to implied vols, a raw SVI smile per expiry, arbitrage checks and a 3D surface. All in the browser." /></picture></a><br/><sub><a href="https://heykav.github.io/volfit/">live</a> · <a href="https://github.com/heykav/volfit">code</a></sub></td><td width="50%" valign="top"><a href="https://heykav.github.io/pe-financial-calculator/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/cards/rivet.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/cards/rivet-light.svg?v=brand" /><img src="assets/hud/cards/rivet.svg?v=brand" width="100%" alt="Rivet: A browser LBO and DCF calculator for a first-pass look at a deal. Illustrative: gross returns, no full three-statement model." /></picture></a><br/><sub><a href="https://heykav.github.io/pe-financial-calculator/">live</a> · <a href="https://github.com/heykav/pe-financial-calculator">code</a></sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://heykav.github.io/vanna/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/cards/vanna.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/cards/vanna-light.svg?v=brand" /><img src="assets/hud/cards/vanna.svg?v=brand" width="100%" alt="vanna: Black-Scholes and binomial pricing, with each trade&#x27;s P&amp;L split into Greeks and an honest residual." /></picture></a><br/><sub><a href="https://heykav.github.io/vanna/">live</a> · <a href="https://github.com/heykav/vanna">code</a></sub></td><td width="50%" valign="top"><a href="https://heykav.github.io/quantdeck/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/cards/quantdeck.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/cards/quantdeck-light.svg?v=brand" /><img src="assets/hud/cards/quantdeck.svg?v=brand" width="100%" alt="QuantDeck: Event-driven backtesting: market orders filled at the next bar&#x27;s open plus slippage. Offline on CSV, no live trading." /></picture></a><br/><sub><a href="https://heykav.github.io/quantdeck/">live</a> · <a href="https://github.com/heykav/quantdeck">code</a></sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://heykav.github.io/microprice-rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/cards/microprice-rust.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/cards/microprice-rust-light.svg?v=brand" /><img src="assets/hud/cards/microprice-rust.svg?v=brand" width="100%" alt="MicroPrice-Rust: A Markov-chain micro-price estimator. Research code on synthetic data; the README shows it does not beat the mid." /></picture></a><br/><sub><a href="https://heykav.github.io/microprice-rust/">live</a> · <a href="https://github.com/heykav/microprice-rust">code</a></sub></td><td width="50%" valign="top"><a href="https://github.com/heykav/fpga-sim-core"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/cards/fpga-sim-core.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/cards/fpga-sim-core-light.svg?v=brand" /><img src="assets/hud/cards/fpga-sim-core.svg?v=brand" width="100%" alt="fpga-sim-core: A cycle model of an FPGA-style tick-to-trade path: PCS framing, ITCH 5.0, order book, DMA. Simulated cycles, not hardware." /></picture></a><br/><sub><a href="https://github.com/heykav/fpga-sim-core">code</a></sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/heykav/photoface"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/cards/photoface.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/cards/photoface-light.svg?v=brand" /><img src="assets/hud/cards/photoface.svg?v=brand" width="100%" alt="photoface: A local desktop app that finds, clusters and lets you correct faces in a photo library. Fixes you make stay pinned." /></picture></a><br/><sub><a href="https://github.com/heykav/photoface">code</a></sub></td><td width="50%" valign="top"><a href="https://heykav.github.io/openresume-live/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/cards/openresume-live.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/cards/openresume-live-light.svg?v=brand" /><img src="assets/hud/cards/openresume-live.svg?v=brand" width="100%" alt="OpenResume Live: A browser resume and portfolio editor with live preview. No account, no server; your draft stays on your device." /></picture></a><br/><sub><a href="https://heykav.github.io/openresume-live/">live</a> · <a href="https://github.com/heykav/openresume-live">code</a></sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://krishnaanubhav.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/cards/krishnaanubhav-com.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/cards/krishnaanubhav-com-light.svg?v=brand" /><img src="assets/hud/cards/krishnaanubhav-com.svg?v=brand" width="100%" alt="krishnaanubhav.com: My site and newsletter: how businesses are valued, explained in normal-human language." /></picture></a><br/><sub><a href="https://krishnaanubhav.com">live</a></sub></td></tr>
-</table>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hud/stack.svg?v=brand" /><source media="(prefers-color-scheme: light)" srcset="assets/hud/stack-light.svg?v=brand" /><img src="assets/hud/stack.svg?v=brand" width="100%" alt="Tools I build with: Python, TypeScript, Rust, C++20, JavaScript, React, Next.js, NumPy, pandas, PySide6, OpenCV, Playwright, GitHub Actions, SVG + CSS" /></picture>
 
 ### About
 
@@ -52,6 +36,19 @@ The question I keep asking of a tool, my own included, is whether it helps me un
 
 <br/>
 
+### Live products
+
+Things people can use today, without cloning anything.
+
+<p align="center">
+<a href="https://tend.krishnaanubhav.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tend.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/tend-light.svg" /><img src="assets/cards/tend.svg" width="49%" alt="Tend: a free, local-first care tool for Apple silicon Macs. It measures what slows your Mac, explains it, and moves files to the Trash only after you approve." /></picture></a>
+<a href="https://krishnaanubhav.com/newsletter/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/krishnaanubhav-com.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/krishnaanubhav-com-light.svg" /><img src="assets/cards/krishnaanubhav-com.svg" width="49%" alt="krishnaanubhav.com: my site and newsletter on how businesses are valued and how deals work, in normal-human language." /></picture></a>
+</p>
+
+**Try it live:** [Tend](https://tend.krishnaanubhav.com) · [AuthPilot](https://authpilot.krishnaanubhav.com) · [volfit](https://heykav.github.io/volfit/) · [Rivet](https://heykav.github.io/pe-financial-calculator/) · [vanna](https://heykav.github.io/vanna/) · [QuantDeck](https://heykav.github.io/quantdeck/) · [MicroPrice-Rust](https://heykav.github.io/microprice-rust/) · [OpenResume Live](https://heykav.github.io/openresume-live/)
+
+<br/>
+
 ### Selected work
 
 <!-- AUTO:projects:start -->
@@ -62,6 +59,9 @@ The question I keep asking of a tool, my own included, is whether it helps me un
 <a href="https://github.com/heykav/quantdeck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/quantdeck.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/quantdeck-light.svg" /><img src="assets/cards/quantdeck.svg" width="49%" alt="quantdeck: Event-driven backtesting in Python, market orders only, filled at the next bar&#x27;s open plus slippage. Runs offline on CSV files. Backtest only: no live or paper trading." /></picture></a>
 <a href="https://github.com/heykav/fpga-sim-core"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/fpga-sim-core.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/fpga-sim-core-light.svg" /><img src="assets/cards/fpga-sim-core.svg" width="49%" alt="fpga-sim-core: A C++20 cycle model of an FPGA-style tick-to-trade path. Latency is counted in simulated cycles on synthetic data, so it is not a hardware or FPGA measurement." /></picture></a>
 <a href="https://github.com/heykav/photoface"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/photoface.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/photoface-light.svg" /><img src="assets/cards/photoface.svg" width="49%" alt="photoface: A local desktop app that finds, clusters and lets you correct faces in a photo library. A face you fix by hand is pinned and never moved again." /></picture></a>
+<a href="https://github.com/heykav/volfit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/volfit.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/volfit-light.svg" /><img src="assets/cards/volfit.svg" width="49%" alt="volfit: Live Deribit options to implied vols, a raw SVI smile per expiry and butterfly and calendar arbitrage checks, drawn as a 3D surface. Runs in the browser." /></picture></a>
+<a href="https://github.com/heykav/authpilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/authpilot.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/authpilot-light.svg" /><img src="assets/cards/authpilot.svg" width="49%" alt="authpilot: What will it take to let users connect an app to your AI agent? Reviewed OAuth guides plus live checks of first-party docs, each with labelled sources." /></picture></a>
+<a href="https://github.com/heykav/openresume-live"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/openresume-live.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/openresume-live-light.svg" /><img src="assets/cards/openresume-live.svg" width="49%" alt="openresume-live: A resume and portfolio editor with a live preview. No account and no AI; drafts stay in your browser and imports are parsed locally." /></picture></a>
 </p>
 <!-- AUTO:projects:end -->
 
