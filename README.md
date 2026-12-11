@@ -8,10 +8,12 @@
 
 <p align="center">
 <a href="#about">About</a> ·
+<a href="#live-products">Live products</a> ·
 <a href="#selected-work">Selected work</a> ·
 <a href="#patches-upstream">Patches upstream</a> ·
 <a href="#how-i-work">How I work</a> ·
-<a href="#contact">Contact</a>
+<a href="#contact">Contact</a> ·
+<a href="https://krishnaanubhav.com/newsletter/">Newsletter</a>
 </p>
 
 </div>
@@ -34,6 +36,19 @@ The question I keep asking of a tool, my own included, is whether it helps me un
 
 <br/>
 
+### Live products
+
+Things people can use today, without cloning anything.
+
+<p align="center">
+<a href="https://tend.krishnaanubhav.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tend.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/tend-light.svg" /><img src="assets/cards/tend.svg" width="49%" alt="Tend: a free, local-first care tool for Apple silicon Macs. It measures what slows your Mac, explains it, and moves files to the Trash only after you approve." /></picture></a>
+<a href="https://krishnaanubhav.com/newsletter/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/krishnaanubhav-com.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/krishnaanubhav-com-light.svg" /><img src="assets/cards/krishnaanubhav-com.svg" width="49%" alt="krishnaanubhav.com: my site and newsletter on how businesses are valued and how deals work, in normal-human language." /></picture></a>
+</p>
+
+**Try it live:** [Tend](https://tend.krishnaanubhav.com) · [AuthPilot](https://authpilot.krishnaanubhav.com) · [volfit](https://heykav.github.io/volfit/) · [Rivet](https://heykav.github.io/pe-financial-calculator/) · [vanna](https://heykav.github.io/vanna/) · [QuantDeck](https://heykav.github.io/quantdeck/) · [MicroPrice-Rust](https://heykav.github.io/microprice-rust/) · [OpenResume Live](https://heykav.github.io/openresume-live/)
+
+<br/>
+
 ### Selected work
 
 <!-- AUTO:projects:start -->
@@ -44,6 +59,9 @@ The question I keep asking of a tool, my own included, is whether it helps me un
 <a href="https://github.com/heykav/quantdeck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/quantdeck.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/quantdeck-light.svg" /><img src="assets/cards/quantdeck.svg" width="49%" alt="quantdeck: Event-driven backtesting in Python, market orders only, filled at the next bar&#x27;s open plus slippage. Runs offline on CSV files. Backtest only: no live or paper trading." /></picture></a>
 <a href="https://github.com/heykav/fpga-sim-core"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/fpga-sim-core.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/fpga-sim-core-light.svg" /><img src="assets/cards/fpga-sim-core.svg" width="49%" alt="fpga-sim-core: A C++20 cycle model of an FPGA-style tick-to-trade path. Latency is counted in simulated cycles on synthetic data, so it is not a hardware or FPGA measurement." /></picture></a>
 <a href="https://github.com/heykav/photoface"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/photoface.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/photoface-light.svg" /><img src="assets/cards/photoface.svg" width="49%" alt="photoface: A local desktop app that finds, clusters and lets you correct faces in a photo library. A face you fix by hand is pinned and never moved again." /></picture></a>
+<a href="https://github.com/heykav/volfit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/volfit.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/volfit-light.svg" /><img src="assets/cards/volfit.svg" width="49%" alt="volfit: Live Deribit options to implied vols, a raw SVI smile per expiry and butterfly and calendar arbitrage checks, drawn as a 3D surface. Runs in the browser." /></picture></a>
+<a href="https://github.com/heykav/authpilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/authpilot.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/authpilot-light.svg" /><img src="assets/cards/authpilot.svg" width="49%" alt="authpilot: What will it take to let users connect an app to your AI agent? Reviewed OAuth guides plus live checks of first-party docs, each with labelled sources." /></picture></a>
+<a href="https://github.com/heykav/openresume-live"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/openresume-live.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/openresume-live-light.svg" /><img src="assets/cards/openresume-live.svg" width="49%" alt="openresume-live: A resume and portfolio editor with a live preview. No account and no AI; drafts stay in your browser and imports are parsed locally." /></picture></a>
 </p>
 <!-- AUTO:projects:end -->
 
@@ -226,4 +244,4 @@ Changes are tested before they are merged, and claims in the READMEs are checked
 
 ### Contact
 
-**[Website](https://krishnaanubhav.com)** · **[LinkedIn](https://www.linkedin.com/in/krishnaanubhav)** · **[X](https://x.com/heykav)** · **[GitHub](https://github.com/heykav)**
+**[Website](https://krishnaanubhav.com)** · **[Newsletter](https://krishnaanubhav.com/newsletter/)** · **[LinkedIn](https://www.linkedin.com/in/krishnaanubhav)** · **[X](https://x.com/heykav)** · **[GitHub](https://github.com/heykav)**
