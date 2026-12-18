@@ -1,6 +1,6 @@
 # SEO / link health
 
-_Last checked: 2026-12-17 10:26 UTC, by `scripts/seo_health_check.py`. Regenerated daily; hand edits here will just be overwritten._
+_Last checked: 2026-12-18 09:59 UTC, by `scripts/seo_health_check.py`. Regenerated daily; hand edits here will just be overwritten._
 
 ## Live pages
 
